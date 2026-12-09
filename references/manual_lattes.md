@@ -1,6 +1,8 @@
 # Manual de Preenchimento do Currículo Lattes (CNPq)
 
-> Conversão automática da minuta do manual (CNPq, Gerência de Plataformas e Serviços Digitais, agosto de 2026), para consulta de dúvidas. O texto que está dentro das imagens de tela não aparece aqui, e a ordem pode se misturar em páginas com duas colunas. Quando houver dúvida, valem o PDF original e a tela atual do Lattes.
+> **Fonte:** Conselho Nacional de Desenvolvimento Científico e Tecnológico. (2026). *Manual de preenchimento do Currículo Lattes* [Minuta]. Diretoria de Análise de Resultados e Soluções Digitais, Gerência de Plataformas e Serviços Digitais. https://www.gov.br/cnpq/pt-br/manuais-de-uso-das-plataformas-do-cnpq
+>
+> Documento público do CNPq, reproduzido aqui só para consulta, sem alteração do conteúdo. Os direitos sobre o texto são do CNPq. Esta versão em Markdown foi obtida por conversão automática do PDF (arquivo "FINAL - Minuta - Manual Lattes", gerado em 7 de agosto de 2026). O texto que está dentro das imagens de tela não aparece aqui, e a ordem pode se misturar em páginas com duas colunas. Os números de página "(p. N)" seguem o PDF. Quando houver dúvida, valem o PDF original, no endereço acima, e a tela atual do Lattes. O CNPq pode ter publicado versão mais nova.
 
 ## Sumário
 

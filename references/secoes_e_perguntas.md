@@ -14,6 +14,7 @@ Resumo do Manual de Preenchimento do Currículo Lattes (CNPq, minuta de agosto d
 8. Bancas
 9. Atuação, revisão e corpo editorial
 10. Projetos, formação e dados gerais
+11. Casos ambíguos
 
 ## 1. Regras comuns (p. 17 a 23)
 
@@ -102,3 +103,23 @@ Perguntar: a banca aconteceu? Quem compôs? Há ata ou declaração?
 - **Prêmios e títulos:** nome, entidade, ano.
 - **Texto inicial:** até 4.000 caracteres. Proponha mudanças separadamente, sem reescrever o texto do pesquisador por conta própria.
 - **Outras informações relevantes:** até 2.000 caracteres.
+
+## 11. Casos ambíguos
+
+Quando uma atividade couber em mais de uma seção, pergunte ao pesquisador antes de preencher (regra 9 do SKILL.md). Mostre as opções, diga qual ele já usa em atividades parecidas e recomende uma. O quadro reúne casos que já apareceram. Ele não esgota as possibilidades.
+
+| Atividade | Opções no Lattes | O que ajuda a decidir |
+|---|---|---|
+| Palestra ou fala convidada | Apresentação de trabalho, natureza "Conferência ou palestra" (p. 57); Curso de curta duração (p. 69) | Fala sem atividade prática tende a ser apresentação. Atividade com carga horária e participantes inscritos tende a ser curso. Veja o padrão já usado. |
+| Workshop, oficina, minicurso, PDW | Curso de curta duração (p. 69); Apresentação de trabalho (p. 57); Participação em evento (p. 94) | Quem conduziu e para quem. Ministrar é curso; apresentar um trabalho próprio é apresentação; só participar é participação em evento. |
+| Nota editorial, editorial, comentário, carta | Artigo publicado (p. 51); Texto em jornal ou revista (p. 55); Outra produção bibliográfica (p. 61) | Se saiu num periódico científico com DOI, costuma ir como artigo. Revista de divulgação ou jornal vai como texto em revista. Pergunte. |
+| Parecer para periódico | Revisor de periódico (p. 45); Trabalhos técnicos, natureza "Parecer" (p. 67) | O manual pede que o nome conste na lista de revisores para a primeira. Se não constar, pergunte qual o pesquisador prefere. |
+| Conselho ou comitê editorial de livro, coletânea ou número especial | Corpo editorial (p. 43, para periódicos); Editoração (p. 71); Outra produção técnica (p. 77) | Corpo editorial é só de periódico e exige o nome no expediente. Para livro, editoração quando houve trabalho de edição. |
+| Hackathon, feira, ação de extensão com evento | Organização de evento (p. 95); Projeto de extensão (p. 47 e 49); os dois | O papel (coordenação, vice, equipe) deve vir do pesquisador e do documento. Se não baterem, pergunte. |
+| Prêmio de melhor trabalho | Prêmios e títulos (p. 33); mais o trabalho premiado, se faltar | São entradas separadas. |
+| Programa de formação, aceleração ou mentoria cursado | Formação complementar (p. 39); Participação em evento (p. 94) | Programa com carga horária e conclusão vai como formação complementar. |
+| Trabalho apresentado em congresso | Apresentação de trabalho (p. 57); Participação em evento (p. 94); Anais (p. 56) | Podem ser duas ou três entradas. Pergunte quais o pesquisador quer. |
+| Forma de participação em evento | Apresentação oral, pôster, convidado, conferencista, participante, ouvinte, avaliador etc. (p. 94) | Campo obrigatório. Se a evidência não disser, pergunte. Não escolha. |
+| Mentoria ou avaliação de trabalhos em evento | Participação em evento como "Avaliador" (p. 94); Banca de comissão julgadora (p. 99) | Comissão julgadora é para edital, concurso ou seleção. Avaliação de trabalhos de congresso vai em participação. |
+| Banca de qualificação | Bancas de trabalhos de conclusão, natureza "qualificação" (p. 98) | Qualificação e defesa da mesma pessoa são duas entradas. |
+
