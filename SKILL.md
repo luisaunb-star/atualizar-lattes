@@ -95,6 +95,6 @@ Depois de salvar:
 
 Atualize o arquivo: mova os itens feitos para "Já feito no Lattes", mantenha os demais e acrescente o que surgiu. Lembre que o currículo ainda não foi enviado ao CNPq.
 
-## Manual do CNPq
+## Manual do CNPq e dúvidas de preenchimento
 
-`references/secoes_e_perguntas.md` resume as regras e indica as páginas. Para detalhes, leia o PDF `references/manual-lattes-cnpq-minuta.pdf`, se estiver presente, em blocos de poucas páginas. O arquivo é uma minuta (agosto de 2026) e a tela atual do Lattes prevalece quando houver diferença.
+`references/secoes_e_perguntas.md` resume as regras e traz as perguntas ao pesquisador. Para dúvidas, consulte `references/manual_lattes.md`, o texto completo do manual: procure o título da seção (`grep -n "^## " references/manual_lattes.md`) e leia só o trecho necessário. Ao responder, cite a página indicada no texto, "(p. N)". O arquivo vem de uma minuta (agosto de 2026), sem o texto das imagens de tela. Quando houver diferença, vale a tela atual do Lattes.

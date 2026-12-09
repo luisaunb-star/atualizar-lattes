@@ -1,6 +1,6 @@
 # Seções do Lattes e perguntas por tipo de atividade
 
-Resumo do Manual de Preenchimento do Currículo Lattes (CNPq, minuta de agosto de 2026). Os números entre parênteses são páginas do PDF.
+Resumo do Manual de Preenchimento do Currículo Lattes (CNPq, minuta de agosto de 2026). Os números entre parênteses são páginas do manual, cujo texto completo está em `manual_lattes.md`.
 
 ## Sumário
 
